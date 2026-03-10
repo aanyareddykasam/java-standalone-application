@@ -1,0 +1,21 @@
+Output:
+PS D:\wad lab\week5> javac -cp ".;mysql-connector-j-9.5.0.jar" StudentCRUD2.java
+PS D:\wad lab\week5> java -cp ".;mysql-connector-j-9.5.0.jar" StudentCRUD2      
+Connecting to database...
+Connected to database.
+Student record created successfully.
+Student records:
+Name: Charlie
+Register Number: 98765432
+Mark 1: 95
+Mark 2: 90
+Mark 3: 92
+---------------------
+Student record deleted successfully.
+Student records:
+Name: Charlie
+Register Number: 98765432
+Mark 1: 95
+Mark 2: 90
+Mark 3: 92
+---------------------

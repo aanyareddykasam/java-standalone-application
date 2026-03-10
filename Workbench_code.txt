@@ -1,0 +1,10 @@
+CREATE DATABASE student_dB;
+USE student_dB;
+CREATE TABLE student (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(50),
+    register_number VARCHAR(20),
+    mark1 INT,
+    mark2 INT,
+    mark3 INT
+);
